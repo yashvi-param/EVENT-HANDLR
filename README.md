@@ -1,16 +1,87 @@
-# React + Vite
+Event Handlers React App 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple React application built to learn and practice event handling in React using Bootstrap for styling.
+The app demonstrates how different events (click, change, submit, etc.) work in React components.
 
-Currently, two official plugins are available:
+📌 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React functional components
 
-## React Compiler
+Event handling examples
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Reusable components
 
-## Expanding the ESLint configuration
+Bootstrap-based responsive UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clean project structure
+
+Beginner-friendly code
+
+🛠️ Tech Stack
+
+React
+
+JavaScript (ES6+)
+
+Bootstrap
+
+CSS
+
+📂 Project Structure
+src/
+│── components/
+│   └── TopNavbar.jsx
+│
+│── EventsPage.jsx
+│── App.js
+│── App.css
+│── index.js
+
+▶️ Getting Started
+1️⃣ Clone the repository
+git clone https://github.com/your-username/event-handlers-react.git
+
+2️⃣ Navigate to the project folder
+cd event-handlers-react
+
+3️⃣ Install dependencies
+npm install
+
+4️⃣ Run the app
+npm start
+
+
+The app will run on:
+👉 http://localhost:3000
+
+🧪 What You’ll Learn
+
+How event handlers work in React
+
+Passing functions as props
+
+Handling user interactions
+
+Using Bootstrap with React
+
+Component-based UI design
+
+📸 UI Overview
+<img width="1915" height="907" alt="image" src="https://github.com/user-attachments/assets/987d870d-46d8-4226-b77c-947bdbdf98eb" />
+
+
+TopNavbar – Navigation bar component
+
+Hero Section – App title and description
+
+EventsPage – Contains event handling examples
+
+📦 Dependencies
+
+react
+
+react-dom
+
+bootstrap
+
+Make sure Bootstrap is imported in your project.
